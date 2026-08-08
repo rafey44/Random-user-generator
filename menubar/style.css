@@ -1,0 +1,142 @@
+:root{
+    --grey:rgb(81, 78, 78);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+.name{
+    font-size: 1.8rem;
+    font-weight: 1rem;
+    font-family: Arial;
+    margin: .2rem .5rem;
+    padding: 1rem;
+}
+
+.navbar{
+    background-color: var(--grey);
+    color: aliceblue;
+    height: 4rem;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+}
+
+.navbar ul li{
+    font-size: 1rem;
+    list-style: none;
+    display: inline-block;
+    line-height: 2rem;
+}
+
+.navbar ul li a{
+    color: rgb(198, 200, 201);
+    text-decoration: none;
+    margin: 2rem .7rem;
+    padding: .5rem;
+    left: 30px;
+    font-family: arial;
+    text-transform: uppercase;
+}
+
+.navbar ul li a:hover{
+    background-color: rgb(114, 115, 116);
+    color: aliceblue;
+    border-radius: .1rem;
+}
+
+.bar{
+    color: aliceblue;
+    font-size: 1.5rem;
+    font-family: bold;
+    margin: 1rem;
+    cursor: pointer;
+    float: right;
+    display: none;
+}
+
+#check{
+    display: none;
+}
+
+
+
+
+
+
+
+@media (max-width: 991px){
+    .name{
+        font-size: 1.3rem;
+    }
+    .navbar ul li a{
+        font-size: .9rem;
+    }
+}
+
+@media (max-width: 799px){
+    .name{
+        font-size: 1rem;
+    }
+    .navbar ul li a{
+        font-size: .5rem;
+    }
+}
+
+@media (max-width: 646px){
+    .name{
+        display: flex;
+        text-align: center;
+        font-size: 1.8rem;
+
+    }
+    .bar{
+        display: block;
+    }
+    ul{
+        position: fixed;
+        width: 12%;
+        height: 100vh;
+        background: grey;
+        color: aliceblue;
+        top:3.5rem;
+        left:-20px;
+        display: flex;
+        flex-direction: column;
+        left: -110%;
+        display: flex;
+        align-items: center;
+        transition: all .3s;
+        margin-left: .5rem;
+
+    }
+    ul li{
+        display: block;
+        position: relative;
+        left: -20px
+    }
+    ul li a{
+        font-size: 5rem;
+       
+    }
+    a:hover,a.active{
+        background: none;
+        color: var(--grey);
+    }
+    #check:checked ~ ul{
+        left: 0;
+    }
+    
+}
+
+@media (max-width: 426px){
+    .name{
+        font-size: 1.2rem;
+    }
+}

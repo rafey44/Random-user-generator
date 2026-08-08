@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Hut</title>
+    <style>
+       * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+}
+
+/* Header */
+header {
+    background-color: #c62828;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+header div:first-child {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Navigation container */
+header div:not(:first-child) {
+    display: inline-block;
+}
+
+/* Links */
+header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+header a:hover {
+    border-bottom: 2px solid white;
+}
+
+/* Main content */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Main text */
+main div {
+    font-size: 34px;
+    font-weight: bold;
+    color: #b71c1c;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #8e0000;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+    <header>
+        <div>Pizza Point</div>
+        <div>
+            <a href="/Home">Home</a>
+            <a href="/About us">About us</a>
+            <a href="/Contact">Contact</a>
+        </div>
+    </header>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/k2DSi1zGEc8?si=epWQLtH6TzoRCalK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <main>
+            <div>
+                Order food Anytime, Anywhere.
+             </div>
+            <img src="https://www.pizzahutpakistan.com/_next/image?url=https%3A%2F%2Fwww.pizzahutpakistan.com%2Fimages%2Fde119d50-c1f5-11f0-aa26-e1878311f180-408x200-Screen-Banner_image_url_-2025-11-10053926.png&w=1080&q=75"alt=Pizza Hut height=200> 
+    </main>
+    <footer>
+            Copyright Pizza Hut All Rights Reserved
+    </footer>
+    
+    <table>
+        <caption>
+        Student Data
+        </caption>
+        <tr>
+            <th colspan="2">Information</th>
+            
+        </tr>
+        <tr>
+            <td>Rafey Mushtaq </td>
+            <td>008</td>
+        </tr>
+    </table>
+    <input type="Text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <label for ="100">
+    <input type="radio" value="BS" name="class" id="100" > bachelor
+    </label>
+    <label for="109">
+    <input type="radio" value="MS"name=class id="109"> masters
+    </label>
+    <br>
+    Select Your city
+    <select Name="Address">
+        <option value="Multan">Multan</option>
+        <option value="Karachi">Karachi</option>
+        <option value="Lahore">Lahore</option>
+        <option value="Bahawalpur">Bahawalpur</option>
+    </select>
+    <br>
+    Give your FeedBack
+    <textArea name="feedBack" placeholder="Plz Give Your Feedback">FeedBack</textArea>
+    <br>
+    <input type="submit" value="Submit">
+</body>
+
+</html>

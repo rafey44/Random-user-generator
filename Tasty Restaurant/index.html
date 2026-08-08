@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Restaurant</title>
+  <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body center align */
+body {
+    background-color: #fff7f0;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 30px;
+}
+
+/* Main heading */
+h1 {
+    color: #b71c1c;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Navigation links */
+nav {
+    margin-bottom: 30px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #b71c1c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Section headings */
+h2 {
+    color: #8e0000;
+    margin: 20px 0 10px;
+    text-align: center;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Form styling */
+form {
+    max-width: 500px;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Form labels and inputs */
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    width: 100%;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background-color: #b71c1c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #8e0000;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    background-color: #b71c1c;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    text-align: center;
+    width: fit-content;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+}
+</style>
+
+</head>
+<body>
+   <h1>Contact Us</h1>
+    <br><br> 
+    <h2>Our Details: </h2>
+    <br>
+    <p>Ph.No: 0300-1234567</p>
+    <p>Email: info@tastyRestaurant.com</p>
+    <p>Address: Bahawalpur</p>
+    <h2>Send Message</h2>
+    <form>
+        <label>Name: </label>
+        <input type="text">
+        <br>
+        <label>email: </label>
+        <input type="Email">
+         <br>
+        <label>Message: </label>
+        <input type="text">
+    </form>
+</body>
+</html>

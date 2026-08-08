@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Paassword Generator</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="passbox">
+           <span id="passbox">Testing</span>
+        </div>
+        <div class="row">
+            <div class="passwd">
+                <div class="left">
+                    Passsword length
+                </div>
+                <div class="right">
+                    <input type="number" id="total-char" max="30" mi="2" value="10" >
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="upper">
+                <div class="left">
+                    Contains UpperCase
+                </div>
+                <div class="right">
+                    <input type="checkbox" id="upper" >
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="lower">
+                <div class="left">
+                     Contains lowerCase
+                </div>
+                <div class="right">
+                     <input type="checkbox" id="lower">
+                </div>
+            </div> 
+        </div>
+        <div class="row">
+            <div class="num">
+                <div class="left">
+                    Contains nummbers
+                </div>
+                <div class="right">
+                    <input type="checkbox" id="numbers">
+                </div> 
+            </div>
+        </div>
+        <div class="row">
+            <div class="symbol">
+                <div class="left">
+                    Contains symbol
+                </div>
+                <div class="right">
+                    <input type="checkbox" id="symbol">
+                </div>
+            </div> 
+        </div>
+        <button id="btn">Generate</button>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

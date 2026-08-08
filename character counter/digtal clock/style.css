@@ -1,0 +1,41 @@
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+.mainBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25rem;
+    height:14rem ;
+    background-color: rgb(129, 163, 193);
+    flex-direction: column;
+    border-radius: 6rem;
+}
+.innerBox{
+    display: flex;
+    flex-direction: row;
+}
+.hours, .min, .sec{
+    width: 3rem;
+    height: 3rem;
+    background-color: rgb(4, 55, 92);
+    color: aliceblue;
+    margin: 1rem;
+    padding: 3px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}

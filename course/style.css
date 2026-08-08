@@ -1,0 +1,215 @@
+:root{
+    --yellow:rgb(251, 149, 46);
+}
+
+body{
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.fjBmIWGqzBExuJuqFvT8UAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-position: center;
+} 
+
+.navbar{
+    display: flex;
+    height: 50px;
+    background: transparent;
+}
+
+.navbar i{
+    font-size: 1.4rem;
+}
+
+.navbar header{
+    color: rgb(251, 149, 46);
+    font-size: 2.5rem;
+    margin: .4rem 2.4rem;
+}
+
+.navbar .link{
+     margin: 1.3rem;
+}
+
+.navbar .link a{
+    color: aliceblue;
+    font-size: 1.5rem;
+    text-decoration: none;
+    padding: 1rem;
+}
+
+.navbar .link a:hover{
+    color: var(--yellow);
+}
+
+.navbar .search-box{
+    background-color: transparent;
+    color: aliceblue;
+    display: flex;
+    border: .1rem solid var(--yellow);
+    border-radius: .2rem;
+    font-size: 1rem;
+    height: 2rem;
+    margin-left: auto;
+    margin-right: 4rem;
+    margin-top: 1.2rem;
+    outline: none;
+    justify-content: space-between;
+    width: 25%;
+    
+}
+
+.navbar .search-box input{
+    background-color: transparent;
+    color: aliceblue;
+    outline: none;
+    border: none;
+}
+
+.navbar .search-box input::placeholder{
+    color: aliceblue;
+    font-size: 1rem;
+}
+
+.navbar .search-box button{
+    position: relative;
+    background-color: var(--yellow);
+    color: aliceblue;
+    border: none;
+    width: 4rem;
+}
+.content{
+    display: flex;
+    align-items: flex-start;
+    text-align: left;
+    width: 100vh;
+    flex-direction: column;
+}
+
+.content h3{
+    font-size: 3rem;
+    color: aliceblue;
+    padding: .3rem;
+    margin-top: 10rem;
+    margin-bottom: 1rem;
+    margin-left: 6rem;
+}
+
+.content span{
+    color: var(--yellow);
+}
+
+.content p{
+    color:rgb(197, 206, 215);
+    font-size: 1.5rem;
+    min-width: 550px;
+    margin-left: 6rem;
+}
+
+.btn{
+    background-color:aliceblue;
+    border-radius: 20px;
+    color: black;
+    width: 7rem;
+    height: 2rem;
+    font-size: 1.4rem;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 6rem;
+    text-decoration: none;
+    outline: none;
+    border: .3rem solid aliceblue;
+}
+
+.btn:hover{
+    background-color: var(--yellow);
+    color: aliceblue;
+    border: .3rem solid var(--yellow);
+}
+
+form{
+    background-color: black;
+    border-radius: 10px;
+    width: 25%;
+    color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    position: absolute;
+    top: 150px;
+    left: 850px;
+}
+
+form h3{
+    background-color: aliceblue;
+    color: black;
+    border-radius: 10px;
+    margin-top: 1rem;
+    margin: 1.5rem;
+    padding: .5rem;
+}
+
+form h3:hover{
+    color: var(--yellow);
+}
+
+form input{
+    color: aliceblue;
+    background: transparent;
+    border-bottom: .1rem solid var(--yellow);
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    padding: 1rem;
+    margin: .5rem 2rem;
+    height: .3rem;
+}
+.btnn{
+    background-color: var(--yellow);
+    color: black;
+    border-radius: 10px;
+    margin-top: .5rem;
+    margin: 1.5rem;
+    padding: .5rem;
+    text-decoration: none;
+    
+}
+
+.btnn:hover{
+    background-color: aliceblue;
+    
+}
+
+.login{
+    font-size: 1.3rem;
+    font-weight: .3rem;
+}
+
+.login a{
+    color: var(--yellow);
+    text-decoration: none;
+}
+
+.sml{
+    font-size: 1.1rem;
+    margin-top: 0;
+    letter-spacing: 2px;
+}
+
+.iconn {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    font-size: 1.5rem;
+    gap:1rem;
+    color: aliceblue;
+    margin-bottom: 1rem;
+}
+
+.iconn i:hover{
+    color: var(--yellow);
+}
+
+.navbar.bar{
+    
+}

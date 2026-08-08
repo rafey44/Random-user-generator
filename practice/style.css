@@ -1,0 +1,151 @@
+.Heading{
+    color: red;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.navbar1{
+   
+   background-color: green;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+li{
+    list-style-type: none;
+    display: inline;
+    
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.outer{
+    height: 200px;
+    width:200px;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+.inner{
+    height: 100px;
+    width:100px;
+    background-color: rgb(220, 222, 212);
+} 
+
+.container{
+    background-color: rgb(62, 56, 56);
+    height: 50rem;
+}
+
+.box{
+    background-color: rgb(9, 247, 231);
+    width: 10rem;
+    height: 10rem;
+    margin: 0rem;
+    padding: 3rem;
+    top: 1.5rem;
+    font-size: 3rem;
+    color: rgb(26, 26, 27);
+    border-radius: 10px;
+    position: relative;
+    /*animation*/
+    animation-name: rightmove;
+    animation-duration: 5s;
+    animation-delay: .5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+   animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    /*animation-direction: alternate;*/
+    animation-fill-mode: forwards;
+    /* transition-property: all;
+    transition-duration: 3s;
+    transition-delay: .5s;
+    transition-timing-function: linear;*/
+}
+/*animation*/
+@keyframes rightmove{
+    from{
+         top: o;
+         left: 0;
+
+    }
+    to{
+         top: o;
+         left: 62rem;
+    }
+}
+
+h2{
+    /*text shadow*/
+    text-shadow: 3px 3px 2px rgb(170, 249, 10);
+}
+
+.box:hover{
+    /*box shadow*/
+    /*box-shadow: inset 1rem 1rem 1rem rgb(45, 46, 44);*/
+    box-shadow: 0 1.5rem 4rem rgb(249, 89, 214);
+    /*transform: scale(1.10);*/
+    width: 15rem;
+    height: 15rem;
+    background-color: blue;
+}
+
+.circle{
+    background-color: blue;
+    border-radius: 50%;
+    height: 5rem;
+    width: 5rem;
+    padding: 3rem;
+    margin: 3rem;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: circlemove 2s linear 0s infinite none;
+}
+
+@keyframes circlemove{
+    0%{
+        top: 1%;
+        left: 5%;
+
+    }
+    30%{
+        top: 5%;
+        left: 60%;
+    }
+    60%{
+        top: 10%;
+        left: 15%;
+    }
+    100%{
+        top: 95%;
+        left: 90%;
+    }
+    
+}
+
+.b{
+    background-color: rgb(253, 252, 252);
+    border-color: black;
+    border-top-color:rgb(62, 61, 61);
+    border-right-color: transparent;
+    border-width: 2rem;
+    border-radius: 50%;
+    border-style:solid;
+    text-align: center;
+    width:30vh;
+    height: 30vh;
+    margin:10px;
+    padding: 10px;
+    color: rgb(19, 18, 18);
+    transition:all 2s linear 1s;
+    animation: loader 4s linear 0s infinite none;
+}
+
+.b:hover{
+    transform: translateY(10rem);
+}
+

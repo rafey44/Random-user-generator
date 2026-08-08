@@ -1,0 +1,296 @@
+*{
+    margin: 0px;
+    font-family: poppins;
+    box-sizing: border-box;
+}
+.navbar{
+    height:60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+ 
+
+}
+.nav-logo{
+   height: 53px;
+   width: 100px;
+   
+}
+
+
+.logo{
+   background-image: url("amazon-logo.png");
+   background-size: cover;
+   height:53px;
+   width: 100%;
+   background-position: center;
+   margin-left: 5px;
+   margin-top: 5px;
+}
+
+
+.border:hover{
+    border: 2px solid white;
+   
+}
+.nav-add{
+    display:flex;
+    margin-left: 11px;
+    margin-top: 10px;
+    flex-direction: column;
+    
+}
+.add-1{
+    color: #CCCCCC;
+    font-size: 12PX;
+    align-items: center;
+    margin-left: 20px;
+}
+.add-2{
+    color: #FFFFFF;
+    font-size: 14PX;
+    font-weight: 600;
+   
+}
+
+.add-icon{
+    display: flex;
+    align-items: center;
+    margin: 8px;
+}
+
+.nav-add:hover{
+    border: 2px solid white ;
+
+}
+
+.nav-search{
+    display: flex;
+    margin-top: 13px;
+    height:35px;
+    margin-left: 30px;
+    justify-content: space-evenly;
+}
+
+.search-select{
+    width:40px;
+    color: #0F1111;
+    background-color: #cdc8c8;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+
+.search-input{
+    width: 450px;
+    border: none;
+}
+
+.search-icon{
+    background-color: rgb(237, 202, 86);
+    height: 35px;
+    width: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border: none;
+    font-size: 1.2rem;
+    color: rgb(46, 46, 42);
+}
+
+.nav-search:hover{
+    border: 2px solid rgb(237, 202, 86);
+
+}
+
+.nav-signIn{
+    margin-top: 12px;
+}
+
+.accounts{
+    color:#FFFFFF;
+    font-size: 1.1rem;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+.Return{
+    margin-top: 12px;
+    font-size: 12px;
+   
+}
+
+.order{
+    color:#FFFFFF;
+    font-size: 1.1rem;
+    font-weight: 900;
+    font-size: 15px;
+}
+
+.cart{
+    color:#FFFFFF;
+    font-size: 1.1rem;
+    font-weight: 900;
+    margin-top: 14px;
+}
+
+.nav-cart{
+    display: flex;
+    margin-top: 13px;
+}
+
+.nav-cart i{
+    font-size: 38px;
+
+}
+.pannel{
+    background-color:rgb(38, 48, 58) ;
+    color: #FFFFFF;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-weight: 700;
+}
+.Options p{
+    display: inline;
+    margin-left: 10px;
+  
+}
+
+.Options{
+    width:70%;
+    font-weight: 500;
+}
+
+.hero-section{
+    background-size: cover;
+   background-image: url("https://m.media-amazon.com/images/I/71F+mTjEkoL._SX3000_.jpg");
+   height: 300px;
+   width: 100%;
+   background-size: cover;
+   display: flex;
+   justify-content: center;
+   align-items: flex-end;
+  
+}
+
+.hero-msg{
+    background-color: #FFFFFF;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 80%;
+    margin-bottom: 25px;
+
+}
+
+.hero-msg a{
+    color: rgb(8, 209, 209);
+}
+
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #ecfdb4;
+    flex-wrap: wrap;
+    padding: 20px 0px 15px;
+
+}
+
+.box{
+   
+    width: 22%;
+    background-color: white;
+    font-size: 12px;
+    margin: 10px;
+    
+    
+}
+
+.box-img{
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    margin: 20px;
+}
+
+.img1{
+    background-image: url("https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2026/Luxury/BTF/Neutrals_Accessories_2x_DESK._SY232_CB788298433_.jpg");
+}
+
+.img2{
+    background-image: url("https://images-na.ssl-images-amazon.com/images/G/01/DiscoTec/2026/Luxury/BTF/BV_2026_2x_Desktop_QC._SY232_CB786789174_.jpg");
+}
+
+.img3{
+    background-image: url("https://m.media-amazon.com/images/I/417HLedv09L._AC_SY290_.jpg");
+}
+
+.img4{
+    background-image: url("https://images-na.ssl-images-amazon.com/images/G/01/GiftCards/2025/Q3/VX-2811/150kb_25kb_HP-SingleImageCard_2x_US._SY608_CB804637783_.jpg");
+}
+.box a{
+    display: inline-block;
+    margin-left: 15px;
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+
+.box h2{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+    
+.foot-pannel1{
+    background-color: #37475a;
+    color: #FFFFFF;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.foot-pannel2{
+    background-color: #303c4b;
+    color: #FFFFFF;
+    height: 270px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+} 
+
+
+ ul{
+    margin-top: 20px;
+}   
+
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    color: #CCCCCC;
+}
+.foot-pannel3{
+    background-color:#283340 ;
+    height: 70px;
+    color: #FFFFFF;
+   text-align: center;
+   
+    
+}
+.pages{
+    padding-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+   
+}
+.copyright{
+     padding-top: 5px;
+    
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page background */
+body {
+    background-color: #f2f6ff;
+    padding: 30px;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 26px;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+/* Form container */
+form {
+    max-width: 600px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* Inputs, select, textarea */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Radio & checkbox spacing */
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 6px;
+    margin-left: 4px;
+}
+
+/* Textarea */
+textarea {
+    resize: none;
+}
+
+/* Button */
+button {
+    background-color: #2a5298;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1e3c72;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    header {
+        font-size: 22px;
+    }
+}
+</style>
+
+</head>
+<body>
+    <header>Student Registration Form</header>
+    <br><br>
+    <form>
+        <label>Full Name :</label>
+        <input type="text" placeholder="Enter Your Full Name"> </form>
+        <br><br>
+        <label>Email :</label>
+        <input type="email" placeholder="Enter Your Email"> </form>
+        <br><br>
+        <label>Password :</label>
+        <input type="password" placeholder="Enter Password" ></form>
+        <br><br>
+        <label>Gender :</label>
+        <br><br>
+        <input type="radio" Name="Gender"></form>Male
+        <br>
+        <input type="radio" Name="Gender"></form>Female
+        <br><br>
+        <label> Select Course :</label>
+        <select>
+        <option> BS Artificial Intelligence</option>
+        <option> BS Information Technology</option>
+        <option> BS Computer Science</option>
+        </select>
+        <br><br>
+        <label>Skills You Have :</label>
+        <input type="checkbox"> HTML
+        <input type="checkbox">JaveScript
+        <input type="checkbox">CSS
+        <br><br>
+        <label>Message For Us :</label>
+        <textArea rows="2" cols="60"></textArea>
+        <br><br>
+        <button type="submit">Register</button>
+</body>
+
+</html>

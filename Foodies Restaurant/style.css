@@ -1,0 +1,99 @@
+*{
+   padding:o;
+  margin:o;
+   color: white;
+   
+}
+div{
+    background-color: rgb(217, 110, 33);
+    height:40px;
+    position:relative;
+    top:2px;
+    
+    
+}
+#logo{
+    color:rgb(32, 32, 29);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;;
+}
+a{
+    margin:20px;
+}
+body {
+    background-color: black;
+}
+h2{
+    text-align: center;
+    font-size:40px ;
+    color:rgb(252, 252, 251);
+}
+p{ 
+    text-align: center;
+    font-size:20px ;
+}
+form{
+     text-align: center;
+     font-size:20px ;
+}
+input{
+    color:black;
+    border-color: coral;
+    
+}
+#box{
+    height:80vh;
+    width: 500px;
+    position:relative;
+    top:12px;
+    background-image: url("Pizza.jpg");
+    background-size:cover;
+}
+h3{
+  text-align:center;
+}
+footer{
+    background-color: rgb(51, 39, 39);
+    position:absolute;
+    bottom:1px;
+    height:50px;
+    width: 1270px;
+    text-align: center;
+}
+#container{
+    height: 200px;
+    width: 800px;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    
+}
+#box1{
+    background-color: blue;
+    height: 80px;
+    width: 80px;
+    display: inline-block;
+}
+#box2{
+    background-color: brown;
+    height: 80px;
+    width: 80px;
+    display: inline-block;
+}
+#box3{
+    background-color: chartreuse;
+    height: 80px;
+    width: 80px;
+    display: inline-block;
+}
+#box4{
+    background-color: cornflowerblue;
+    height: 80px;
+    width: 80px;
+    display: inline-block;
+}
+@media(width:500){
+    #box{
+        color: blue;
+    }
+}

@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+}
+.container{
+    width:20%;
+    height:22%;
+    padding: 6px;
+    background-color: rgb(105, 146, 241);
+    color: aliceblue;
+}
+.passbox{
+    width:100%;
+    display: block;
+    background-color: aliceblue;
+    color: black;
+    padding: 3px;
+    border-radius: 3px;
+    
+}
+.passwd{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    font-size: 18px;
+    background-color: rgb(105, 146, 241);
+}
+input[type="number"]{
+    width:35px;
+    height:15px;
+    margin-right: 1.5px;
+    border:1px solid rgb(111, 99, 99);
+}
+.symbol{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    font-size: 18px;
+    background-color: rgb(105, 146, 241);
+}
+.upper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    font-size: 18px;
+    background-color: rgb(105, 146, 241);
+}
+.lower{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    font-size: 18px;
+    background-color: rgb(105, 146, 241);
+}
+.num{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    font-size: 18px;
+    background-color: rgb(105, 146, 241);
+}
+.btn{
+    background-color: rgb(21, 59, 105);
+    padding: 1px;
+    margin: 3px;
+    color: aliceblue;
+    width:80%;
+    border: none;
+    border-radius: 4px;
+    
+}
+.left{
+    font-size: 15px;
+}
+.right{
+    font-size: 15px;
+}
