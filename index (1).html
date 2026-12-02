@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rafey Mushtaq | Generative AI &amp; Agentic AI Developer</title>
+  <meta name="description" content="Portfolio of Rafey Mushtaq, BS Artificial Intelligence student building Generative AI and Agentic AI applications.">
+  <meta property="og:title" content="Rafey Mushtaq | Generative AI & Agentic AI">
+  <meta property="og:description" content="AI agents, RAG apps and LLM projects by Rafey Mushtaq.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="net" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a href="#home" class="logo">rafey<span>.ai</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav id="menu">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#education">Education</a>
+      <a href="#certs">Certifications</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HOME -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Hi, I'm Rafey Mushtaq</h1>
+        <p class="tagline">Building Intelligent Solutions with Generative AI &amp; Agentic AI</p>
+        <p class="intro">5th-semester BS Artificial Intelligence student looking for a GenAI or Agentic AI internship where I can work on real projects and learn from experienced engineers.</p>
+        <div class="btns">
+          <a class="btn primary" href="#projects">Explore My Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="photo">
+          <!-- Put your photo at images/profile.jpg -->
+          <img src="images/profile.jpg" alt="Rafey Mushtaq" onerror="this.remove()">
+          <span>RM</span>
+        </div>
+        <div class="trace glass" aria-label="Agent trace">
+          <p class="t-line"><b>Thought</b> Who is Rafey?</p>
+          <p class="t-line"><b>Action</b> read(profile)</p>
+          <p class="t-line"><b>Observation</b> BS AI student, CGPA 3.90, builds AI agents and RAG apps.</p>
+          <p class="t-line"><b>Goal</b> GenAI / Agentic AI internship.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="glass about">
+        <p>I am a 5th-semester BS Artificial Intelligence student with a strong interest in Generative AI and Agentic AI. I have completed training in both areas and worked on several practical AI-powered projects.</p>
+        <p>I enjoy exploring Large Language Models, building AI agents, working with APIs, and developing RAG-based applications. I also have experience with Python, Streamlit, CrewAI agent workflows, LLM APIs (Gemini, Claude and OpenAI), GitHub, Google Colab, and deploying AI applications.</p>
+        <p>I am continuously learning, with the goal of contributing to real-world AI projects.</p>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid3">
+        <article class="glass skill"><h3>Programming &amp; Web</h3>
+          <ul class="chips"><li>Python</li><li>HTML5</li><li>CSS3</li><li>JavaScript (Basic)</li></ul></article>
+        <article class="glass skill"><h3>Generative &amp; Agentic AI</h3>
+          <ul class="chips"><li>Generative AI</li><li>Agentic AI</li><li>LLMs</li><li>Prompt Engineering</li><li>RAG</li><li>AI Agents</li><li>CrewAI</li><li>LLM APIs (Gemini, Claude, OpenAI)</li><li>AI-Assisted Coding</li></ul></article>
+        <article class="glass skill"><h3>Tools &amp; Technologies</h3>
+          <ul class="chips"><li>Streamlit</li><li>GitHub</li><li>Google Colab</li><li>VS Code</li><li>Groq API</li><li>REST APIs</li><li>JSON</li><li>Cloudflare</li></ul></article>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="grid3">
+        <article class="glass card"><h3>Talent-to-Business AI Agent</h3>
+          <p>An AI agent that gives skilled people a step-by-step business roadmap, including marketing, target audience, and pricing.</p>
+          <ul class="chips"><li>Python</li><li>Streamlit</li><li>AI Agent</li></ul>
+          <a class="btn primary" href="https://talent-to-business-ai-agent.streamlit.app/" target="_blank" rel="noopener">Live Demo</a></article>
+        <article class="glass card"><h3>AI Customer Support Agent</h3>
+          <p>An AI-powered customer support application that answers user queries using its available knowledge base. If requested information is unavailable, it clearly informs the user.</p>
+          <ul class="chips"><li>Python</li><li>Streamlit</li><li>Knowledge Base</li></ul>
+          <a class="btn primary" href="https://ai-customer-support-agentt.streamlit.app/" target="_blank" rel="noopener">Live Demo</a></article>
+        <article class="glass card"><h3>Smart Docs</h3>
+          <p>An AI app that lets users upload documents and retrieve specific information from them.</p>
+          <ul class="chips"><li>Python</li><li>Streamlit</li><li>Document Retrieval</li></ul>
+          <a class="btn primary" href="https://smartdocs--ai.streamlit.app/" target="_blank" rel="noopener">Live Demo</a></article>
+        <article class="glass card"><h3>AI Resume Analyzer</h3>
+          <p>An AI application that reviews an uploaded resume and suggests sections to improve.</p>
+          <ul class="chips"><li>Python</li><li>Streamlit</li><li>LLM</li></ul>
+          <a class="btn primary" href="https://aii-resume-analyzer.streamlit.app/" target="_blank" rel="noopener">Live Demo</a></article>
+        <article class="glass card"><h3>AI Recipe Generator</h3>
+          <p>An AI application that generates a complete recipe from the ingredients a user has.</p>
+          <ul class="chips"><li>LLM</li><li>Cloudflare</li></ul>
+          <a class="btn primary" href="https://airepositorygenerator.rafeydesinnook.workers.dev/" target="_blank" rel="noopener">Live Demo</a></article>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <article class="glass edu">
+        <h3>Bachelor of Science in Artificial Intelligence (BS AI)</h3>
+        <p>Government Sadiq College Women University, Bahawalpur, Pakistan</p>
+        <ul class="chips"><li>5th Semester</li><li>CGPA 3.90</li><li>Expected graduation 2028</li></ul>
+      </article>
+    </section>
+
+    <!-- 6. CERTIFICATIONS -->
+    <section id="certs">
+      <h2>Certifications</h2>
+      <!-- Certificate images are in images/certs/. Links open in a new tab. -->
+      <div class="grid2">
+        <article class="glass cert"><div class="icon">&#9672;</div><h3>Generative and Agentic AI Application Developer</h3>
+          <p>Pak Angels Generative &amp; Agentic AI Training, Cohort 11 (Aug to Oct 2026). Issued October 17, 2026. Certificate ID: PAGAI-TP-0934. Included practical learning and hackathon activities.</p>
+          <a class="btn ghost cert-link" href="images/certs/pak-angels-certificate.jpeg">View Certificate</a></article>
+        <article class="glass cert"><div class="icon">&#9672;</div><h3>Machine Learning in Python</h3>
+          <p>DataCamp statements of accomplishment:</p>
+          <div class="mini-links">
+            <a class="btn ghost cert-link" href="https://www.datacamp.com/statement-of-accomplishment/course/e2b7e45162eef6ee12816e9368a76de1d980b0ce?raw=1">Understanding Machine Learning</a>
+            <a class="btn ghost cert-link" href="https://www.datacamp.com/statement-of-accomplishment/course/ee536c23cef8b1e079f4232ebc5d7c873c6bac8b?raw=1">Preprocessing for ML in Python</a>
+            <a class="btn ghost cert-link" href="https://www.datacamp.com/statement-of-accomplishment/course/9a2cf34ea27545093d13b368514bc78b6569ae65?raw=1">Feature Engineering for ML in Python</a>
+          </div></article>
+        <article class="glass cert"><div class="icon">&#9672;</div><h3>Google AI Courses</h3>
+          <p>Course certificates from Google, offered through Coursera (December 2026):</p>
+          <div class="mini-links">
+            <a class="btn ghost cert-link" href="https://coursera.org/share/ac913a09f4ce8ef7b4b054f564b4d39e">Introduction to AI</a>
+            <a class="btn ghost cert-link" href="https://coursera.org/share/f14040d9b39eccb779cf99e65420b049">Discover the Art of Prompting</a>
+          </div></article>
+        <article class="glass cert"><div class="icon">&#9672;</div><h3>Social Media Marketing</h3>
+          <p>NextGen Digital University, Batch 30. One-month course under mentor Zain Ali. Certificate of Participation issued August 16, 2025.</p>
+          <a class="btn ghost cert-link" href="images/certs/ndu-social-media-marketing.jpeg">View Certificate</a></article>
+      </div>
+    </section>
+
+    <!-- 7. ACHIEVEMENTS -->
+    <section id="achievements">
+      <h2>Achievements</h2>
+      <div class="grid2">
+        <article class="glass edu">
+          <h3>AI Hackathon Participation</h3>
+          <p>Took part in AI-related hackathons during my Generative AI and Agentic AI training with Pak Angels.</p>
+        </article>
+        <article class="glass edu">
+          <h3>CM Honhaar Scholarship</h3>
+          <p>Recipient of the CM Honhaar Scholarship during my BS Artificial Intelligence studies.</p>
+        </article>
+        <article class="glass edu">
+          <h3>Top Performer Award</h3>
+          <p>Awarded the Top Performer seal on my Pak Angels Generative &amp; Agentic AI Training certificate (Cohort 11, 2026).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="glass about">
+        <p>Based in Bahawalpur, Punjab, Pakistan. Open to remote GenAI and Agentic AI internship opportunities. Let's connect.</p>
+        <div class="btns">
+          <a class="btn primary" href="https://www.linkedin.com/in/rafey-mushtaq-204b16371" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn primary" href="https://github.com/rafey44" target="_blank" rel="noopener">GitHub</a>
+          
+          <a class="btn ghost" href="mailto:rafeydesignnook@gmail.com">Email Me</a>
+          <!-- Put your PDF at cv/Rafey-Mushtaq-CV.pdf -->
+          <a class="btn ghost" href="cv/Rafey-Mushtaq-CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> Rafey Mushtaq</footer>
+  <button id="top" aria-label="Scroll to top">&uarr;</button>
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
